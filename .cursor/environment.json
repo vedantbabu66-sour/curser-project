@@ -1,0 +1,14 @@
+{
+  "name": "curser-project",
+  "install": "npm ci || npm install",
+  "terminals": [
+    {
+      "name": "api",
+      "command": "npm run dev:server"
+    },
+    {
+      "name": "client",
+      "command": "npm run dev:client"
+    }
+  ]
+}
