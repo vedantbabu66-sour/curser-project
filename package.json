@@ -1,0 +1,22 @@
+{
+  "name": "curser-project",
+  "version": "1.0.0",
+  "description": "A small task board web app (Express API + modern static UI) used as the reference app for the Cloud Agent development environment.",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
