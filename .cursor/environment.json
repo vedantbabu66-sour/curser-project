@@ -1,0 +1,17 @@
+{
+  "name": "curser-project",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "server",
+      "command": "npm start",
+      "description": "Runs the Live Markdown Preview server on port 3000 (http://localhost:3000)."
+    }
+  ],
+  "ports": [
+    {
+      "name": "markdown-preview",
+      "port": 3000
+    }
+  ]
+}

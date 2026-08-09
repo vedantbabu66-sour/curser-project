@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Markdown Preview</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div class="brand-text">
+            <p class="product">Markstream</p>
+            <p class="tagline">Live Markdown Preview</p>
+          </div>
+        </div>
+        <div class="actions">
+          <button type="button" id="btn-reset" class="btn ghost">Reset</button>
+          <button type="button" id="btn-save" class="btn solid">Save</button>
+          <span id="status" class="status" role="status">ready</span>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="pane editor-pane" aria-label="Markdown editor">
+          <div class="pane-label">Markdown</div>
+          <textarea
+            id="editor"
+            class="editor"
+            spellcheck="false"
+            aria-label="Markdown source"
+          ></textarea>
+        </section>
+
+        <section class="pane preview-pane" aria-label="Rendered preview">
+          <div class="pane-label">Preview</div>
+          <article id="preview" class="preview prose"></article>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
