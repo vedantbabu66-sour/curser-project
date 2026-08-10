@@ -1,0 +1,19 @@
+{
+  "name": "curser-project",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "user": "node",
+  "install": "npm ci || npm install",
+  "terminals": [
+    {
+      "name": "api",
+      "command": "npm run dev:server"
+    },
+    {
+      "name": "client",
+      "command": "npm run dev:client"
+    }
+  ]
+}
