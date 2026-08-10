@@ -1,0 +1,17 @@
+{
+  "name": "curser-project",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "server",
+      "command": "npm start",
+      "description": "Runs the Pathfinder browser integration lab on port 3000 (http://localhost:3000)."
+    }
+  ],
+  "ports": [
+    {
+      "name": "pathfinder",
+      "port": 3000
+    }
+  ]
+}
