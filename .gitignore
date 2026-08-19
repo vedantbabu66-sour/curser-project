@@ -1,6 +1,11 @@
 node_modules/
+dist/
+build/
 data/
-.DS_Store
+coverage/
 *.log
+.DS_Store
 .env
 .env.*
+.env.local
+*.tsbuildinfo
