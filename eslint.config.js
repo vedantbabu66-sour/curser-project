@@ -17,6 +17,23 @@ export default tseslint.config(
     },
   },
   {
+    files: ["pathfinder/**/*.js"],
+    languageOptions: {
+      sourceType: "commonjs",
+      globals: { ...globals.node },
+    },
+    rules: {
+      "@typescript-eslint/no-require-imports": "off",
+    },
+  },
+  {
+    files: ["pathfinder/public/**/*.js"],
+    languageOptions: {
+      sourceType: "script",
+      globals: { ...globals.browser },
+    },
+  },
+  {
     files: ["client/**/*.{ts,tsx}"],
     languageOptions: {
       globals: { ...globals.browser },

@@ -2,18 +2,22 @@
   "name": "curser-project",
   "private": true,
   "version": "1.0.0",
-  "description": "Full-stack Todo app (Express API + Vite/React client) used to validate the Cloud Agent development environment.",
+  "description": "Full-stack Todo app (Express API + Vite/React client) plus the Pathfinder browser integration lab, used to validate the Cloud Agent development environment.",
   "workspaces": [
     "server",
-    "client"
+    "client",
+    "pathfinder"
   ],
   "scripts": {
     "dev": "concurrently -n server,client -c blue,magenta \"npm:dev:server\" \"npm:dev:client\"",
     "dev:server": "npm run dev --workspace server",
     "dev:client": "npm run dev --workspace client",
+    "dev:pathfinder": "npm run dev --workspace pathfinder",
     "build": "npm run build --workspace server && npm run build --workspace client",
     "start": "npm run start --workspace server",
-    "test": "npm run test --workspace server",
+    "test": "npm run test --workspace server && npm run test --workspace pathfinder",
+    "test:server": "npm run test --workspace server",
+    "test:pathfinder": "npm run test --workspace pathfinder",
     "typecheck": "npm run typecheck --workspace server && npm run typecheck --workspace client",
     "lint": "eslint ."
   },
